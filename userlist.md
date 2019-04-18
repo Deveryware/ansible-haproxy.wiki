@@ -30,7 +30,7 @@ Example:
         insecure_password: "{{ kibana_password }}"
 
     haproxy_userlists:
-    - name: kibana
+    - name: www
       groups:
       - name: kibana_access
         users:
