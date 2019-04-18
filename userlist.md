@@ -8,6 +8,8 @@ It accepts a list of mappings of the following format:
 
 ### groups
 
+Accepts a list of mappings of the following format:
+
 * _name_ ;
 * _users_.
 
