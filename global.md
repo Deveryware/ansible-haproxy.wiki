@@ -49,17 +49,12 @@ Accepts a mappings in the following format:
 
 ### socket
 
-Accepts two formats: a simple string or a more complex list of mappings.
-
-For the later the following format applies:
+Accepts the following format applies:
 
 * _path_,
 * _params_: optional.
 
 Example:
-
-    stats:
-      socket: '/run/haproxy/admin.sock mode 660 level admin'
 
     stats:
       socket:
