@@ -154,7 +154,7 @@ List, optional.
 
 List, optional.
 
-## redirect
+## redirects
 
 List, optional.
 
