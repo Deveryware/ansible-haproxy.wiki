@@ -48,7 +48,7 @@ Accepts a list of mappings in the following format:
 
 ## mode
 
-String.
+String, optional.
 
 Example:
 
