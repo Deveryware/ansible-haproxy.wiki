@@ -43,7 +43,7 @@ Accepts a list of mappings in the following format:
 - _ip_ ;
 - _port_: optional ;
 - _maxconn_: optional ;
-- _params: list, optional.
+- _params_: list, optional.
 
 Example:
 
