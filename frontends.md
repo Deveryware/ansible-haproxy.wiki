@@ -1,6 +1,6 @@
-# frontend
+# frontends
 
-The frontend section can be configured with the YAML tree haproxy_frontends.
+The frontends section can be configured with the YAML tree haproxy_frontends.
 
 Example:
 
