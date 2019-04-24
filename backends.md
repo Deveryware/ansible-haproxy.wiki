@@ -1,6 +1,6 @@
-# backend
+# backends
 
-The backend section can be configured with the YAML tree haproxy_backends.
+The backend section can be configured with the YAML tree `haproxy_backends`.
 
 Example:
 
