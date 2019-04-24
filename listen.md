@@ -112,21 +112,6 @@ Example:
     - param: connect
       value: 5000
 
-## timeout
-
-Optional.
-
-Accepts a mapping in the following format:
-
-- _param_ ;
-- _value_.
-
-Example:
-
-    timout:
-    - param: connect
-      value: 5000
-
 ## reqadd
 
 List, optional.
