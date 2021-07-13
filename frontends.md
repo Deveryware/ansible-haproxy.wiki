@@ -13,7 +13,7 @@ Example:
       acl:
       - { name: acl-is-static, condition: path_beg /static }
       use_backend:
-      - { name: be-static, confition: if acl-is-static }
+      - { name: be-static, condition: if acl-is-static }
 
 ## name
 
